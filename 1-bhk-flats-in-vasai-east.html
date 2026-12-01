@@ -8,7 +8,7 @@
   <meta name="keywords" content="1 BHK flat in Vasai East, 1 BHK under 40 lakhs Vasai East, Techton Akhand 1 BHK price, Yashwant Smart City 1 BHK, 1 BHK near Vasai station" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://akhandplus.in/1-bhk-flats-in-vasai-east.html" />
-  <link rel="icon" type="image/png" href="/assets/logos/v_logo.png" />
+  <link rel="icon" type="image/png" href="./assets/logos/v_logo.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="1 BHK Flats in Vasai East Starting ₹39.99 Lacs* — Techton Akhand" />
   <meta property="og:description" content="440–501 sq.ft. carpet area with 4 ft wide balcony, 10 ft floor-to-floor height, 1 Acre open podium & 30+ lifestyle amenities." />
@@ -68,7 +68,7 @@
 <body>
   <header>
     <div class="wrap nav">
-      <a href="/"><img src="/assets/logos/h_logo.png" alt="Techton Akhand" style="height:42px;width:auto" /></a>
+      <a href="./"><img src="./assets/logos/h_logo.png" alt="Techton Akhand" style="height:42px;width:auto" /></a>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <a href="tel:+918180029929" class="btn btn-dark">+91 81800 29929</a>
         <a href="https://wa.me/918180029929?text=Hi%2C%20I%20want%201%20BHK%20floor%20plan%20and%20cost%20sheet%20for%20Techton%20Akhand." target="_blank" rel="noopener" class="btn btn-wa">WhatsApp</a>
@@ -77,7 +77,7 @@
   </header>
 
   <main class="wrap">
-    <p style="font-size:12px;color:#6B655D;margin-top:20px"><a href="/" style="color:#8C6A32">Home</a> &rsaquo; 1 BHK Flats in Vasai East</p>
+    <p style="font-size:12px;color:#6B655D;margin-top:20px"><a href="./" style="color:#8C6A32">Home</a> &rsaquo; 1 BHK Flats in Vasai East</p>
     <div class="grid">
       <div>
         <span style="display:inline-block;background:#1C1B19;color:#E5C896;padding:5px 12px;border-radius:99px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">Yashwant Smart City · Vasai East</span>
@@ -100,7 +100,7 @@
             <li>MahaRERA Registered (P99000079420, P99000053393, P99000054814, P99000054800)</li>
           </ul>
         </div>
-        <p style="margin-top:16px"><a href="/" class="btn btn-dark">View Full Project, 2 BHK &amp; EMI Calculator &rarr;</a></p>
+        <p style="margin-top:16px"><a href="./" class="btn btn-dark">View Full Project, 2 BHK &amp; EMI Calculator &rarr;</a></p>
       </div>
 
       <div class="card">
@@ -114,16 +114,16 @@
           <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">Send 1 BHK Cost Sheet &rarr;</button>
           <p id="formMsg" style="font-size:12px;margin-top:10px;color:#1E8E5A;font-weight:600"></p>
         </form>
-        <a href="/assets/brochure/akhand_brochure.pdf" target="_blank" rel="noopener" class="btn btn-dark" style="width:100%;justify-content:center;box-sizing:border-box;margin-top:8px">Download Brochure PDF</a>
+        <a href="./assets/brochure/akhand_brochure.pdf" target="_blank" rel="noopener" class="btn btn-dark" style="width:100%;justify-content:center;box-sizing:border-box;margin-top:8px">Download Brochure PDF</a>
       </div>
     </div>
   </main>
 
   <footer style="border-top:1px solid #E7E1D6;padding:26px 0;text-align:center;font-size:13px;color:#5A554E">
     <div class="wrap">
-      <img src="/assets/logos/v_logo.png" alt="Techton Akhand" style="height:86px;width:auto;margin-bottom:10px" />
+      <img src="./assets/logos/v_logo.png" alt="Techton Akhand" style="height:86px;width:auto;margin-bottom:10px" />
       <div>Techton Lifespaces · Yashwant Smart City, Vasai East 401208 · +91 81800 29929</div>
-      <div style="margin-top:8px"><a href="/" style="color:#8C6A32">Main Website</a> · <a href="/2-bhk-flats-in-vasai-east.html" style="color:#8C6A32">2 BHK Flats in Vasai East</a> · <a href="/vasai-east-property-guide.html" style="color:#8C6A32">Vasai East Guide</a></div>
+      <div style="margin-top:8px"><a href="./" style="color:#8C6A32">Main Website</a> · <a href="./2-bhk-flats-in-vasai-east.html" style="color:#8C6A32">2 BHK Flats in Vasai East</a> · <a href="./vasai-east-property-guide.html" style="color:#8C6A32">Vasai East Guide</a></div>
     </div>
   </footer>
   <script>
@@ -134,7 +134,7 @@
       if (!/^[6-9]\d{9}$/.test(payload.mobile)) { msg.style.color='#dc2626'; msg.textContent='Enter a valid 10-digit Indian mobile number.'; return; }
       msg.style.color='#8C6A32'; msg.textContent='Sending enquiry...';
       try {
-        var r = await fetch('/api/send_lead.php', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload) });
+        var r = await fetch('./api/send_lead.php', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload) });
         if (!r.ok) throw new Error('fallback');
       } catch (_) {
         await fetch('https://formsubmit.co/ajax/bombaysites@gmail.com', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(Object.assign({_subject:'1 BHK Enquiry — '+payload.name,_captcha:'false'}, payload)) }).catch(function(){});
