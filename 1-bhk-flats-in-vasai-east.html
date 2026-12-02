@@ -104,14 +104,14 @@
       </div>
 
       <div class="card">
-        <p style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8C6A32;margin:0">Instant Cost Sheet &amp; Floor Plan</p>
-        <h2 style="font-size:24px;margin:6px 0 14px">Get 1 BHK Price Breakup</h2>
+        <p style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8C6A32;margin:0">Instant Brochure &amp; Floor Plan</p>
+        <h2 style="font-size:24px;margin:6px 0 14px">Get 1 BHK Floor Plans &amp; Sizes</h2>
         <form id="seoLeadForm">
           <input type="text" name="name" placeholder="Full Name *" required />
           <input type="tel" name="mobile" placeholder="10-Digit Mobile No. *" maxlength="10" required />
           <input type="email" name="email" placeholder="Email Address (Optional)" />
-          <input type="hidden" name="configuration" value="1 BHK (₹39.99 Lacs*)" />
-          <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">Send 1 BHK Cost Sheet &rarr;</button>
+          <input type="hidden" name="configuration" value="1 BHK (440–501 sq.ft.)" />
+          <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">Send 1 BHK Floor Plans &rarr;</button>
           <p id="formMsg" style="font-size:12px;margin-top:10px;color:#1E8E5A;font-weight:600"></p>
         </form>
         <a href="./assets/brochure/akhand_brochure.pdf" target="_blank" rel="noopener" class="btn btn-dark" style="width:100%;justify-content:center;box-sizing:border-box;margin-top:8px">Download Brochure PDF</a>
@@ -139,7 +139,7 @@
       } catch (_) {
         await fetch('https://formsubmit.co/ajax/bombaysites@gmail.com', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(Object.assign({_subject:'1 BHK Enquiry — '+payload.name,_captcha:'false'}, payload)) }).catch(function(){});
       }
-      msg.style.color='#1E8E5A'; msg.textContent='Thank you! Our desk will share the 1 BHK cost sheet & floor plans shortly.';
+      msg.style.color='#1E8E5A'; msg.textContent='Thank you! Our desk will share the 1 BHK floor plans & details shortly.';
       f.reset();
     });
   </script>
