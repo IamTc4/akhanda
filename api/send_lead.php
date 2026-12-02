@@ -50,9 +50,9 @@ $lines = [
 
 $body = implode("\r\n", $lines);
 
-$host = preg_replace('/[^a-zA-Z0-9.-]/', '', $_SERVER['HTTP_HOST'] ?? 'akhandplus.in');
+$host = preg_replace('/[^a-zA-Z0-9.-]/', '', $_SERVER['HTTP_HOST'] ?? 'akhandelite.in');
 $host = preg_replace('/^www\./i', '', $host);
-$domain = $host !== '' ? $host : 'akhandplus.in';
+$domain = $host !== '' ? $host : 'akhandelite.in';
 $replyTo = ($email !== '' && filter_var($email, FILTER_VALIDATE_EMAIL)) ? $email : "noreply@{$domain}";
 
 $headers = "From: leads@{$domain}\r\n";

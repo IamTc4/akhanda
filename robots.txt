@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://akhandplus.in/sitemap.xml
+Sitemap: https://akhandelite.in/sitemap.xml
